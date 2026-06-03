@@ -2156,6 +2156,50 @@ video {
   }
 }
 
+@media (min-width: 761px) and (max-width: 980px) {
+  .site-nav,
+  .lang-switch {
+    justify-content: center;
+  }
+
+  .section-side,
+  .section-content,
+  .home-hero-text,
+  .student-info,
+  .student-detail,
+  .profile-sections article,
+  .gallery-block,
+  .download-list article,
+  .plain-focus,
+  .plain-list article,
+  .timeline-item,
+  .memory-card figcaption,
+  .gallery-grid figcaption,
+  .activity-video figcaption,
+  .activity-photo-grid figcaption,
+  .section-side .eyebrow,
+  .section-side h1,
+  .section-side h2,
+  h1,
+  h2,
+  h3,
+  .hero-lead,
+  .gallery-block > p,
+  .profile-sections p,
+  .plain-list p {
+    text-align: center;
+  }
+
+  .home-photo {
+    justify-self: center;
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+}
+
 @media (max-width: 390px) {
   .container {
     width: min(100% - 1rem, 100%);
@@ -2286,6 +2330,318 @@ video {
 
   .train-card {
     width: 210px;
+  }
+}
+
+/* Final phone layout: calm, readable, and not crowded. */
+@media (max-width: 760px) {
+  body {
+    background: var(--bg);
+  }
+
+  .container {
+    width: min(100% - 1.15rem, 100%);
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    width: 100%;
+    margin: 0;
+    padding: 0.55rem 0.55rem 0.65rem;
+    background: color-mix(in srgb, var(--bg) 96%, white 4%);
+    border-bottom: 1px solid rgba(145, 96, 169, 0.16);
+  }
+
+  .site-nav {
+    display: flex;
+    width: 100%;
+    gap: 0.45rem;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0.1rem 0 0.35rem;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .site-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .site-nav a {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: max-content;
+    max-width: 11.5rem;
+    padding: 0.52rem 0.82rem;
+    border-radius: 999px;
+    background: rgba(157, 63, 202, 0.06);
+    border: 1px solid rgba(145, 96, 169, 0.14);
+    font-size: 0.78rem;
+    line-height: 1.25;
+    white-space: nowrap;
+    scroll-snap-align: start;
+  }
+
+  .site-nav a.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+
+  .lang-switch {
+    display: flex;
+    width: 100%;
+    gap: 0.35rem;
+    justify-content: center;
+  }
+
+  .lang-btn {
+    width: auto;
+    min-width: 3.15rem;
+    padding: 0.42rem 0.58rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    background: transparent;
+    border: 1px solid rgba(145, 96, 169, 0.16);
+  }
+
+  .theme-btn {
+    min-width: 4rem;
+  }
+
+  .page-flow {
+    padding: 0.65rem 0 2.8rem;
+  }
+
+  .split-section,
+  .page-flow > .split-section:first-child {
+    display: block;
+    margin-top: 0;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid rgba(145, 96, 169, 0.16);
+  }
+
+  .section-side {
+    margin-bottom: 0.85rem;
+  }
+
+  .section-side,
+  .section-content,
+  .home-hero-text,
+  .student-info,
+  .student-detail,
+  .profile-sections article,
+  .gallery-block,
+  .download-list article,
+  .plain-focus,
+  .plain-list article,
+  .timeline-item {
+    text-align: start;
+  }
+
+  .section-side .eyebrow,
+  .section-side h1,
+  .section-side h2,
+  h1,
+  h2,
+  h3 {
+    text-align: center;
+  }
+
+  h1 {
+    margin-bottom: 0.35rem;
+    font-size: clamp(1.75rem, 10vw, 2.35rem);
+    line-height: 1.18;
+  }
+
+  h2 {
+    font-size: clamp(1.25rem, 7vw, 1.65rem);
+    line-height: 1.3;
+  }
+
+  h3 {
+    font-size: 1.02rem;
+    line-height: 1.45;
+  }
+
+  .eyebrow {
+    margin-bottom: 0.35rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+  }
+
+  .hero-lead,
+  .gallery-block > p,
+  .profile-sections p,
+  .plain-list p,
+  .download-list p,
+  .timeline-item p {
+    max-width: 100%;
+    font-size: 0.96rem;
+    line-height: 1.9;
+    text-align: start;
+  }
+
+  .home-hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .home-photo {
+    order: -1;
+    width: min(100%, 21rem);
+    margin: 0 auto;
+    border-radius: 18px;
+    overflow: hidden;
+  }
+
+  .home-photo img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 50% center;
+    border-radius: 18px;
+  }
+
+  .student-info {
+    width: 100%;
+    margin: 0;
+    padding: 0.95rem 0 0;
+    border-bottom: 0;
+  }
+
+  .student-info h2 {
+    margin-bottom: 0.75rem;
+    text-align: center;
+  }
+
+  .student-details-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .student-detail {
+    padding: 0.72rem 0;
+    text-align: start;
+  }
+
+  .student-detail span {
+    font-size: 0.77rem;
+  }
+
+  .student-detail strong {
+    font-size: 0.98rem;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+    margin-top: 0.9rem;
+  }
+
+  .btn {
+    min-height: 44px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+  }
+
+  .profile-sections {
+    gap: 0;
+  }
+
+  .profile-sections article {
+    padding: 1.05rem 0;
+    border-bottom: 1px solid rgba(145, 96, 169, 0.13);
+  }
+
+  .profile-sections article:first-child {
+    padding-top: 0;
+  }
+
+  .profile-sections article:last-child {
+    border-bottom: 0;
+  }
+
+  .gallery-block {
+    gap: 0.8rem;
+  }
+
+  .gallery-grid,
+  .gallery-grid.two-columns,
+  .gallery-grid.compact,
+  .lesson-gallery,
+  .activity-photo-grid,
+  .gallery-feature,
+  .activity-hero-media {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+
+  .gallery-grid figure,
+  .lesson-gallery figure,
+  .activity-photo-grid figure,
+  .activity-video,
+  .memory-card {
+    margin: 0;
+    padding: 0 0 1rem;
+    border-bottom: 1px solid rgba(145, 96, 169, 0.12);
+  }
+
+  .gallery-grid figure:last-child,
+  .lesson-gallery figure:last-child,
+  .activity-photo-grid figure:last-child {
+    border-bottom: 0;
+  }
+
+  .gallery-grid img,
+  .lesson-gallery img,
+  .activity-photo-grid img,
+  .activity-video video,
+  .memory-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 16px;
+    object-fit: cover;
+  }
+
+  .gallery-grid figcaption,
+  .lesson-gallery figcaption,
+  .activity-video figcaption,
+  .activity-photo-grid figcaption,
+  .memory-card figcaption {
+    padding: 0.55rem 0 0;
+    font-size: 0.86rem;
+    line-height: 1.65;
+    text-align: start;
+  }
+
+  .download-list,
+  .timeline-list,
+  .plain-list {
+    gap: 0;
+  }
+
+  .download-list article,
+  .timeline-item,
+  .plain-list article {
+    padding: 1rem 0;
+  }
+
+  .file-status {
+    width: 100%;
+    margin-top: 0.55rem;
+    border-radius: 999px;
+  }
+
+  .train-photo-card {
+    width: min(78vw, 17rem);
   }
 }
 
