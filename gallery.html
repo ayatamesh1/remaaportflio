@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>رماء | معرض الصور</title>
+    <meta name="theme-color" content="#170a20" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=12" />
+  </head>
+  <body data-page="gallery">
+    <div class="page-noise" aria-hidden="true"></div>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+    <div class="bg-orb orb-3" aria-hidden="true"></div>
+
+    <header class="site-header container reveal">
+      <nav class="site-nav">
+        <a data-page-link="home" data-i18n="nav.home" href="./index.html">من أنا</a>
+        <a data-page-link="cs" data-i18n="nav.cs" href="./cs-projects.html">المشاهدات الصفية</a>
+        <a data-page-link="cv" data-i18n="nav.cv" href="./cv.html">الدروس التي قمت بتمريرها</a>
+        <a data-page-link="gallery" data-i18n="nav.gallery" href="./gallery.html">معرض الصور</a>
+        <a data-page-link="summary" data-i18n="nav.summary" href="./summary.html">تلخيص السنة التطبيقية</a>
+      </nav>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="ar" type="button">AR</button>
+        <button class="lang-btn" data-lang="en" type="button">EN</button>
+        <button class="lang-btn" data-lang="he" type="button">HE</button>
+        <button class="lang-btn theme-btn" id="themeToggle" type="button" aria-label="تبديل المظهر">
+          DARK
+        </button>
+      </div>
+    </header>
+
+    <main class="container page-flow">
+      <section class="split-section reveal">
+        <div class="section-side">
+          <p class="eyebrow" data-i18n="gallery.eyebrow">Gallery</p>
+          <h1 data-i18n="gallery.title">معرض الصور</h1>
+        </div>
+        <div class="section-content">
+          <p class="hero-lead" data-i18n="gallery.subtitle">
+            صفحة مخصصة لتوثيق الصور والفيديوهات المرتبطة بالدروس والأنشطة التي تم تنفيذها خلال سنة التطبيق العملي.
+          </p>
+        </div>
+      </section>
+
+      <section class="split-section reveal">
+        <div class="section-side">
+          <p class="eyebrow" data-i18n="gallery.aiEyebrow">AI Lesson</p>
+          <h2 data-i18n="gallery.aiTitle">صور من درس الذكاء الاصطناعي</h2>
+        </div>
+        <div class="section-content gallery-block">
+          <p data-i18n="gallery.aiText">
+            توثق هذه الصور تنفيذ درس الذكاء الاصطناعي لطلاب الصف التاسع، والذي تناول الاستخدام الواعي والمسؤول للذكاء الاصطناعي، وتضمّن أنشطة تفاعلية ولعبة كاهوت ساهمت في زيادة مشاركة الطلاب.
+          </p>
+          <div class="gallery-grid two-columns">
+            <figure>
+              <img src="./images/ذكائ اصطناعي رمائ.jpeg" alt="صورة من درس الذكاء الاصطناعي" />
+              <figcaption data-i18n="gallery.aiCaption1">جانب من تنفيذ درس الذكاء الاصطناعي مع طلاب الصف التاسع.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/رمائ ذكائ اصطناعي.jpeg" alt="صورة من نشاط الذكاء الاصطناعي" />
+              <figcaption data-i18n="gallery.aiCaption2">تفاعل الطلاب خلال الأنشطة التعليمية ولعبة كاهوت.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="split-section reveal">
+        <div class="section-side">
+          <p class="eyebrow" data-i18n="gallery.powerpointEyebrow">PowerPoint</p>
+          <h2 data-i18n="gallery.powerpointTitle">صور من درس PowerPoint</h2>
+        </div>
+        <div class="section-content gallery-block">
+          <p data-i18n="gallery.powerpointText">
+            تظهر هذه الصور جانبًا من التطبيق العملي الذي قام به طلاب الصف الثامن أثناء تعلمهم إنشاء العروض التقديمية وإضافة النصوص والصور والحركات المختلفة.
+          </p>
+          <div class="gallery-grid">
+            <figure>
+              <img src="./images/2.jpeg" alt="صورة من درس PowerPoint 2" />
+              <figcaption data-i18n="gallery.powerpointCaption1">تطبيق عملي لإنشاء العروض التقديمية.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/3.jpeg" alt="صورة من درس PowerPoint 3" />
+              <figcaption data-i18n="gallery.powerpointCaption2">إضافة النصوص والصور داخل الشرائح.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/4.jpeg" alt="صورة من درس PowerPoint 4" />
+              <figcaption data-i18n="gallery.powerpointCaption3">تنسيق الشرائح أثناء العمل داخل الصف.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/5.jpeg" alt="صورة من درس PowerPoint 5" />
+              <figcaption data-i18n="gallery.powerpointCaption4">مشاركة الطلاب في تنفيذ المهمة المطلوبة.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/6.jpeg" alt="صورة من درس PowerPoint 6" />
+              <figcaption data-i18n="gallery.powerpointCaption5">تدريب الطلاب على الحركات والتأثيرات.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/7.jpeg" alt="صورة من درس PowerPoint 7" />
+              <figcaption data-i18n="gallery.powerpointCaption6">عرض نماذج من عمل الطلاب خلال الدرس.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/8.jpeg" alt="صورة من درس PowerPoint 8" />
+              <figcaption data-i18n="gallery.powerpointCaption7">جانب من التفاعل العملي في الحصة.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="split-section reveal">
+        <div class="section-side">
+          <p class="eyebrow" data-i18n="gallery.learningEyebrow">Learning Center</p>
+          <h2 data-i18n="gallery.learningTitle">صور من نشاط مركز التعلم</h2>
+        </div>
+        <div class="section-content gallery-block">
+          <p data-i18n="gallery.learningText">
+            توثق هذه الصور النشاط المحوسب الذي قمت بتصميمه لتعريف الطلاب بأجزاء الحاسوب بطريقة تعليمية تفاعلية تعتمد على جمع النقاط والعملات الذهبية.
+          </p>
+          <div class="gallery-feature">
+            <figure class="activity-video">
+              <video src="./images/15.mp4" controls preload="metadata"></video>
+              <figcaption data-i18n="gallery.learningVideoCaption">مقطع قصير من نشاط مركز التعلم.</figcaption>
+            </figure>
+            <div class="gallery-grid compact">
+              <figure>
+                <img src="./images/10.jpeg" alt="صورة من نشاط مركز التعلم 10" />
+                <figcaption data-i18n="gallery.learningCaption1">تفاعل الطلاب مع النشاط المحوسب.</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/11.jpeg" alt="صورة من نشاط مركز التعلم 11" />
+                <figcaption data-i18n="gallery.learningCaption2">تعلم أجزاء الحاسوب بطريقة عملية.</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/12.jpeg" alt="صورة من نشاط مركز التعلم 12" />
+                <figcaption data-i18n="gallery.learningCaption3">جمع النقاط والعملات خلال النشاط.</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/13.jpeg" alt="صورة من نشاط مركز التعلم 13" />
+                <figcaption data-i18n="gallery.learningCaption4">مشاركة الطلاب في حل التحديات.</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/14.jpeg" alt="صورة من نشاط مركز التعلم 14" />
+                <figcaption data-i18n="gallery.learningCaption5">جانب من تنفيذ النشاط داخل مركز التعلم.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="split-section reveal">
+        <div class="section-side">
+          <p class="eyebrow" data-i18n="gallery.schoolVisitEyebrow">School Visit</p>
+          <h2 data-i18n="gallery.schoolVisitTitle">صور من زيارة المدرسة الشاملة</h2>
+        </div>
+        <div class="section-content gallery-block">
+          <p data-i18n="gallery.schoolVisitText">
+            تعكس هذه الصور تجربتي خلال الزيارة التعليمية للمدرسة الشاملة ومشاهدة درس لزملائي ومساعدة الطلاب في المشاركة وحل الاسئلة.
+          </p>
+          <div class="gallery-grid compact">
+            <figure>
+              <img src="./images/17.jpeg" alt="صورة من زيارة المدرسة الشاملة 17" />
+              <figcaption data-i18n="gallery.schoolVisitCaption1">جانب من الزيارة التعليمية للمدرسة الشاملة.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/18.jpeg" alt="صورة من زيارة المدرسة الشاملة 18" />
+              <figcaption data-i18n="gallery.schoolVisitCaption2">مشاهدة درس لزملائي ومتابعة سير الحصة.</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/19.jpeg" alt="صورة من زيارة المدرسة الشاملة 19" />
+              <figcaption data-i18n="gallery.schoolVisitCaption3">مساعدة الطلاب في المشاركة وحل الاسئلة.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="split-section reveal">
+        <div class="section-side">
+          <p class="eyebrow" data-i18n="gallery.appreciationEyebrow">Appreciation</p>
+          <h2 data-i18n="gallery.appreciationTitle">شكر وتقدير</h2>
+        </div>
+        <div class="section-content gallery-block">
+          <figure class="memory-card">
+            <img src="./images/16.jpeg" alt="صورة تذكارية مع المرشدة فاطمة كبها" />
+            <figcaption data-i18n="gallery.appreciationText">
+              صورة تذكارية مع المرشدة فاطمة كبها، تقديرًا لجهودها ودعمها المتواصل خلال سنة التطبيق العملي.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        <span data-i18n="footer.rightsPrefix">©</span>
+        <span id="year"></span>
+        <span data-i18n="footer.rightsName">رماء. جميع الحقوق محفوظة.</span>
+      </p>
+    </footer>
+
+    <script src="./lang/ar.js?v=7"></script>
+    <script src="./lang/en.js?v=7"></script>
+    <script src="./lang/he.js?v=7"></script>
+    <script src="./script.js?v=3"></script>
+  </body>
+</html>
